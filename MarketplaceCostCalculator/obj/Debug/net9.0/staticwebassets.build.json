@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "kjxXzkdTKCVzEWkLhdVhzoxNq6hmXGJWMO1ZzQhWbwU=",
+  "Source": "MarketplaceCostCalculator",
+  "BasePath": "_content/MarketplaceCostCalculator",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
